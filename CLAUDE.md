@@ -89,7 +89,47 @@ Followed by markdown sections:
 | Financial & SEC Research | edgartools, fred-economic-data | 5 |
 | Protein Engineering | esm, glycoengineering, adaptyv | 3 |
 
+| Microsoft 365 | ms365-outlook, ms365-teams, ms365-sharepoint, ms365-pnp-cli | 8 |
+
 See `docs/scientific-skills.md` for the full catalog.
+
+## Skill Routing Rules
+
+When the user makes a request, you MUST check whether it matches a skill and load its `SKILL.md` before responding. Read the relevant `SKILL.md` and follow its instructions, workflows, and code examples. Do NOT improvise when a skill exists — use it.
+
+### Microsoft 365 Skills
+
+| User says... | Load this skill | Path |
+|-------------|----------------|------|
+| "send email", "read inbox", "outlook", "mail", "email" | **ms365-outlook** | `scientific-skills/ms365-outlook/SKILL.md` |
+| "calendar", "schedule", "meeting", "appointment", "book a room", "free/busy" | **ms365-calendar** | `scientific-skills/ms365-calendar/SKILL.md` |
+| "teams", "teams chat", "channel message", "post to teams", "adaptive card" | **ms365-teams** | `scientific-skills/ms365-teams/SKILL.md` |
+| "sharepoint", "document library", "sharepoint list", "sharepoint site" | **ms365-sharepoint** | `scientific-skills/ms365-sharepoint/SKILL.md` |
+| "onedrive", "upload file", "my files", "cloud storage", "share a file" | **ms365-onedrive** | `scientific-skills/ms365-onedrive/SKILL.md` |
+| "onenote", "notebook", "notes", "note-taking" | **ms365-onenote** | `scientific-skills/ms365-onenote/SKILL.md` |
+| "tenant admin", "user provisioning", "conditional access", "MFA", "offboarding", "Azure AD", "Entra ID", "license management" | **ms365-tenant-manager** | `scientific-skills/ms365-tenant-manager/SKILL.md` |
+| "PnP CLI", "m365 cli", "CLI for Microsoft 365", "site provisioning" | **ms365-pnp-cli** | `scientific-skills/ms365-pnp-cli/SKILL.md` |
+
+### Document Creation Skills
+
+| User says... | Load this skill | Path |
+|-------------|----------------|------|
+| "word document", "docx", "create a report/memo/letter" | **docx** | `scientific-skills/docx/SKILL.md` |
+| "spreadsheet", "xlsx", "excel", "csv data" | **xlsx** | `scientific-skills/xlsx/SKILL.md` |
+| "presentation", "slides", "pptx", "pitch deck" | **pptx** | `scientific-skills/pptx/SKILL.md` |
+| "pdf", "fillable form", "pdf report" | **pdf** | `scientific-skills/pdf/SKILL.md` |
+
+### Scientific Skills (General Rule)
+
+For any scientific, research, or data analysis request, check if a matching skill exists under `scientific-skills/`. The `description` field in each `SKILL.md` frontmatter lists trigger keywords. When in doubt, search `marketplace.json` for a matching skill name.
+
+### How to Use a Skill
+
+1. **Read** the skill's `SKILL.md` file
+2. **Follow** its workflows, code examples, and API references
+3. **Read** files from `references/` when you need deeper detail on a subtopic
+4. **Use** the skill's recommended libraries, packages, and API patterns — do not substitute alternatives
+5. **Cite** which skill you are using when responding to the user
 
 ## Plugin Registry
 
