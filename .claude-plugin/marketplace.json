@@ -187,7 +187,15 @@
         "./scientific-skills/edgartools",
         "./scientific-skills/usfiscaldata",
         "./scientific-skills/hedgefundmonitor",
-        "./scientific-skills/alpha-vantage"
+        "./scientific-skills/alpha-vantage",
+        "./scientific-skills/ms365-outlook",
+        "./scientific-skills/ms365-calendar",
+        "./scientific-skills/ms365-teams",
+        "./scientific-skills/ms365-sharepoint",
+        "./scientific-skills/ms365-onedrive",
+        "./scientific-skills/ms365-onenote",
+        "./scientific-skills/ms365-tenant-manager",
+        "./scientific-skills/ms365-pnp-cli"
       ]
     }
   ]
